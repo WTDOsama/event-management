@@ -1,0 +1,37 @@
+{
+  "name": "gatherly-event-management",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=20.19.0" },
+  "description": "Full-stack event discovery, registration and management platform",
+  "scripts": {
+    "dev": "concurrently -k \"npm:server\" \"npm:client\"",
+    "client": "npm run dev --prefix client -- --host 0.0.0.0",
+    "server": "node --watch server/server.js",
+    "build": "npm run build --prefix client",
+    "start": "NODE_ENV=production node server/server.js",
+    "seed": "node server/utils/seed.js",
+    "test": "node --test --test-concurrency=1 server/tests/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.13.6",
+    "node-cron": "^4.6.0",
+    "nodemailer": "^10.6.7",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "mailparser": "^3.15.5",
+    "mongodb-memory-server": "^12.1.0",
+    "smtp-server": "^3.22.0",
+    "supertest": "^7.3.2"
+  }
+}

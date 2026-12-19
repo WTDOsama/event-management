@@ -1,0 +1,10 @@
+@import './styles/base.css';
+@import './styles/layout.css';
+@import './styles/discover.css';
+@import './styles/details.css';
+@import './styles/forms.css';
+@import './styles/tickets.css';
+@import './styles/management.css';
+@import './styles/admin.css';
+@import './styles/profile.css';
+@import './styles/responsive.css';

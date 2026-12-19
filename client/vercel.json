@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/events/:path*", "destination": "/index.html" },
+    { "source": "/tickets", "destination": "/index.html" },
+    { "source": "/my-events", "destination": "/index.html" },
+    { "source": "/create", "destination": "/index.html" },
+    { "source": "/admin", "destination": "/index.html" },
+    { "source": "/profile", "destination": "/index.html" }
+  ]
+}
